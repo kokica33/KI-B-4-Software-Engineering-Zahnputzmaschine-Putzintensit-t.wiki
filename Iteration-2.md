@@ -42,9 +42,6 @@
 3. Timer-Mock für Tests wichtig
 4. Package-Struktur von Anfang an wichtig
 
-## Demo-Video/Screenshots
-[Links zu Demo-Material]
-
 ## Nächste Schritte (Iteration 3)
 - Drucksensor-Integration
 - Benutzerprofilverwaltung
