@@ -21,12 +21,23 @@ Entwicklung einer intelligenten Steuerung für elektrische Zahnbürsten mit folg
 - Sicherheitsfunktionen
 - Putzzeit-Tracking
 
-### 📊 Aktuelle Iteration
-**Iteration 2** (Abgeschlossen ✅)
-- Implementierung verschiedener Putzmodi
-- Timer-Funktionalität
-- Feedback-System
-- Bereichsbasiertes Putzen
+### Iterative Entwicklung
+Das Projekt wurde in 3 Iterationen entwickelt:
+
+1. **Iteration 1**: Basis-Funktionalität
+   - State Pattern Implementation
+   - Grundlegende Intensitätsstufen
+   - Einfache Konsolen-Ausgabe
+
+2. **Iteration 2**: Erweiterte Features
+   - Observer Pattern für Event-Handling
+   - Hardware-Abstraktion (Mock)
+   - Erweiterte Drucksensor-Logik
+
+3. **Iteration 3**: Benutzerfreundlichkeit
+   - Progressive Information Disclosure
+   - Dashboard und Visualisierungen
+   - Umfassende Test-Suite
 
 ### 🚀 Quick Links
 - [Requirements](https://github.com/kokica33/KI-B-4-Software-Engineering-Zahnputzmaschine-Putzintensit-t/wiki/2.-Requirements) - Alle Anforderungen
@@ -34,12 +45,6 @@ Entwicklung einer intelligenten Steuerung für elektrische Zahnbürsten mit folg
 - [Design](https://github.com/kokica33/KI-B-4-Software-Engineering-Zahnputzmaschine-Putzintensit-t/wiki/4.-Design) - Detailliertes Design mit UML
 - [Test Strategy](https://github.com/kokica33/KI-B-4-Software-Engineering-Zahnputzmaschine-Putzintensit-t/wiki/6.-Test%E2%80%90Strategy) - Teststrategie
 - [Traceability Matrix](https://github.com/kokica33/KI-B-4-Software-Engineering-Zahnputzmaschine-Putzintensit-t/wiki/7.-Traceability%E2%80%90Matrix) - Nachverfolgbarkeit
-
-### 📈 Projektfortschritt
-- [x] Iteration 1: Grundfunktionalität (State Machine)
-- [x] Iteration 2: Drucksensor-Integration
-- [ ] Iteration 3: Timer und erweiterte Features
-- [ ] Iteration 4: GUI und Statistiken
 
 ### 🛠️ Technologie-Stack
 - **Sprache**: Java 17
